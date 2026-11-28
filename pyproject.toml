@@ -16,4 +16,5 @@ dependencies = [
     "pypdf>=6.0.0",
     "langchain-community>=0.4",
     "pydantic>=2.0",
+    "grpcio-tools>=1.76.0",
 ]
