@@ -6,6 +6,8 @@ Este projeto implementa um sistema de busca semântica que permite:
 - **Ingestão**: Ler um arquivo PDF e salvar suas informações em um banco de dados PostgreSQL com extensão pgVector
 - **Busca**: Permitir que o usuário faça perguntas via linha de comando (CLI) e receba respostas baseadas apenas no conteúdo do PDF
 
+**Link do exercício**: [Desafio Técnico - Ingestão e Busca Semântica com LangChain e PostgreSQL](https://plataforma.fullcycle.com.br/courses/a091b0fe-a5c6-4287-a3d3-1ec61defcfd3/413/224/266/conteudos?projeto=70&fase=293)
+
 ## Tecnologias Utilizadas
 
 - **Linguagem**: Python
