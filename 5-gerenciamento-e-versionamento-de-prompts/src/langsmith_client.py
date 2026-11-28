@@ -7,7 +7,7 @@ load_dotenv()
 
 client = Client()
 
-prompt = client.pull_prompt("agent-pull-request-creator:dev")
+prompt = client.pull_prompt("agent-pull-request-creator")
 model = init_chat_model("gpt-4o-mini")
 chain = prompt | model
 print(chain.invoke({
